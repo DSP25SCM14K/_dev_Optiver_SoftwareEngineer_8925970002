@@ -4,14 +4,16 @@ Role-focused portfolio for Dev Kumar. Static HTML, CSS, and JavaScript with an a
 
 ## Company and role research
 
-The site’s visual and content direction reflects the published role scope; public-facing copy emphasizes the work and experience without naming a target company.
+**Role and company context.** The current Austin Software Engineer role places engineers with traders, researchers, and hardware engineers to build research-driven automated trading systems. Its remit spans data ingestion, features, simulation, high-performance C++/FPGA execution, scalable research tooling, and frequent production changes. Optiver describes Austin as a research-driven HFT hub where teams run systematic ML-based strategies and own work across data/research pipelines and production applications.
+
+**Résumé fit and portfolio decisions.** The resume supports that breadth with a complete market-data-to-execution path, ML features, FPGA/ASIC integration, distributed experimentation, and simulation/live reconciliation. I centered the visual narrative on iteration across software and hardware rather than a single latency metric.
 
 Official sources reviewed:
 
-- [Optiver — Software Engineer, Austin](https://www.optiver.com/join-us/jobs/technology/austin/software-engineer-2/)
-- [Optiver — Austin office and HFT systems](https://www.optiver.com/join-us/locations/austin)
-- [Optiver — Austin technology roles](https://www.optiver.com/join-us/jobs/technology/austin/)
+- [https://www.optiver.com/join-us/jobs/technology/austin/software-engineer-2/](https://www.optiver.com/join-us/jobs/technology/austin/software-engineer-2/)
+- [https://www.optiver.com/join-us/locations/austin](https://www.optiver.com/join-us/locations/austin)
+- [https://www.optiver.com/join-us/jobs/technology/austin/](https://www.optiver.com/join-us/jobs/technology/austin/)
 
 ## Publish
 
-GitHub Actions deploys this static website to GitHub Pages on pushes to `main`.
+GitHub Actions deploys this static website to GitHub Pages on pushes to `main`. Experience section: 15 bullets.
